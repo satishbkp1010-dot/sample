@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather Dashboard | Real-Time Forecast</title>
+    
+    <meta name="description" content="A real-time Weather Dashboard built with Vanilla JS and public REST APIs.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@500;700;800&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="weather.css">
+    
+    <script src="script.js" defer></script>
+    <script src="weather.js" defer></script>
+</head>
+<body>
+    <!-- Dynamic Background Shapes -->
+    <div class="bg-shapes">
+        <div class="shape shape-1"></div>
+        <div class="shape shape-2"></div>
+        <div class="shape shape-3"></div>
+    </div>
+
+    <a href="#main-content" class="skip-link">Skip to Main Content</a>
+    
+    <div id="aria-live-announcer" class="visually-hidden" aria-live="polite"></div>
+
+    <header>
+        <div class="container nav-wrapper">
+            <a href="index.html" class="logo" aria-label="Home - Satish Kumar">SK.</a>
+            <nav aria-label="Main Navigation">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="projects.html">Projects</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li>
+                        <button id="theme-toggle" class="theme-toggle" aria-label="Toggle Dark Mode" title="Toggle Theme">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+                                <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                            </svg>
+                        </button>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main-content" class="animate-fade-in weather-main">
+        <div class="container" style="max-width: 900px;">
+            <div class="weather-app card">
+                
+                <div class="weather-header">
+                    <h1>Weather Dashboard</h1>
+                    <p>Get real-time weather and forecasts for any city.</p>
+                </div>
+
+                <form id="weather-form" class="weather-form" aria-label="Search for a city">
+                    <div class="input-group">
+                        <input type="text" id="city-input" class="weather-input" placeholder="e.g., London, Tokyo, New York" aria-label="City name input" required autocomplete="off">
+                        <button type="submit" class="btn btn-primary btn-search" aria-label="Search weather">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+                            <span>Search</span>
+                        </button>
+                    </div>
+                </form>
+
+                <div id="loading-spinner" class="loading-state visually-hidden" aria-hidden="true">
+                    <div class="spinner"></div>
+                    <p>Fetching weather data...</p>
+                </div>
+
+                <div id="error-message" class="error-message visually-hidden" aria-hidden="true" role="alert">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="8" x2="12" y2="12"></line><line x1="12" y1="16" x2="12.01" y2="16"></line></svg>
+                    <span id="error-text">City not found. Please try again.</span>
+                </div>
+
+                <div id="weather-content" class="weather-content visually-hidden" aria-hidden="true">
+                    
+                    <div class="current-weather">
+                        <div class="weather-main-info">
+                            <h2 id="city-name" class="city-name">London, UK</h2>
+                            <p id="current-date" class="current-date">Monday, 22 June</p>
+                            <div class="temperature-display">
+                                <span id="current-temp" class="current-temp">22</span><span class="temp-unit">°C</span>
+                            </div>
+                            <div class="condition-display">
+                                <div id="current-icon" class="weather-icon"></div>
+                                <span id="current-condition" class="current-condition">Partly Cloudy</span>
+                            </div>
+                        </div>
+
+                        <div class="weather-details grid">
+                            <div class="detail-card">
+                                <div class="detail-icon">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path></svg>
+                                </div>
+                                <div class="detail-info">
+                                    <span class="detail-label">Wind Speed</span>
+                                    <span id="wind-speed" class="detail-value">12 km/h</span>
+                                </div>
+                            </div>
+                            
+                            <div class="detail-card">
+                                <div class="detail-icon">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"></path></svg>
+                                </div>
+                                <div class="detail-info">
+                                    <span class="detail-label">Humidity</span>
+                                    <span id="humidity" class="detail-value">60%</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="forecast-section">
+                        <h3>7-Day Forecast</h3>
+                        <div class="forecast-container" id="forecast-container">
+                            <!-- Forecast cards will be dynamically injected here -->
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Satish Kumar. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>

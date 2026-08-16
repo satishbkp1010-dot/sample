@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Me | Satish Kumar</title>
+    
+    <meta name="description" content="Learn more about Satish Kumar, a front-end developer passionate about accessible web experiences.">
+    <meta name="keywords" content="About Satish Kumar, Web Developer Biography, Skills, Experience">
+    <meta name="author" content="Satish Kumar">
+    
+    <meta property="og:title" content="About Me | Satish Kumar">
+    <meta property="og:description" content="Learn more about my background, skills, and experience as a web developer.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://satishkumar.com/about.html">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@500;700;800&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <!-- Dynamic Background Shapes -->
+    <div class="bg-shapes">
+        <div class="shape shape-1"></div>
+        <div class="shape shape-2"></div>
+        <div class="shape shape-3"></div>
+    </div>
+
+    <a href="#main-content" class="skip-link">Skip to Main Content</a>
+    
+    <div id="aria-live-announcer" class="visually-hidden" aria-live="polite"></div>
+
+    <header>
+        <div class="container nav-wrapper">
+            <a href="index.html" class="logo" aria-label="Home - Satish Kumar">SK.</a>
+            <nav aria-label="Main Navigation">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="projects.html">Projects</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li>
+                        <button id="theme-toggle" class="theme-toggle" aria-label="Toggle Dark Mode" title="Toggle Theme">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+                                <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                            </svg>
+                        </button>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main-content" class="animate-fade-in">
+        <article class="container" aria-labelledby="about-heading" style="max-width: 800px; margin: 0 auto;">
+            <h1 id="about-heading" style="text-align: center; margin-bottom: 2rem;">About Me</h1>
+            
+            <section aria-labelledby="profile-heading">
+                <h2 id="profile-heading">Profile</h2>
+                <p>Hello! I'm Satish, a passionate Front-End Developer with a strong focus on creating web applications that are robust, accessible, and enjoyable to use. My journey in web development started with a curiosity about how websites work, which quickly blossomed into a professional career.</p>
+                <p>I believe that the web should be accessible to everyone. Therefore, I strictly adhere to WCAG guidelines and write semantic HTML by default. In my spare time, I enjoy contributing to open-source projects and staying updated with the latest web standards.</p>
+            </section>
+
+            <section aria-labelledby="background-heading" style="margin-top: 3rem;">
+                <h2 id="background-heading">Background & Experience</h2>
+                <p>Over the past few years, I have worked with various companies, ranging from early-stage startups to established enterprises. I've had the opportunity to build e-commerce platforms, highly interactive dashboards, and scalable component libraries.</p>
+                <ul style="padding-left: 1.5rem; margin-bottom: 1rem; color: var(--text-secondary);">
+                    <li style="margin-bottom: 0.5rem;"><strong>Senior Front-End Developer</strong> at TechCorp (2023 - Present)</li>
+                    <li style="margin-bottom: 0.5rem;"><strong>Web Developer</strong> at Creative Studio (2020 - 2023)</li>
+                    <li><strong>Junior Developer</strong> at Startup Inc. (2018 - 2020)</li>
+                </ul>
+            </section>
+            
+            <div style="text-align: center; margin-top: 3rem;">
+                <a href="contact.html" class="btn btn-primary">Get In Touch</a>
+            </div>
+        </article>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Satish Kumar. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>

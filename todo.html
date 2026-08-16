@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive To-Do List</title>
+    
+    <meta name="description" content="A fully functional interactive To-Do List web application built with Vanilla JS.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@500;700;800&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="todo.css">
+    
+    <!-- Using defer to ensure DOM is loaded before script executes -->
+    <script src="script.js" defer></script>
+    <script src="todo.js" defer></script>
+</head>
+<body>
+    <!-- Dynamic Background Shapes -->
+    <div class="bg-shapes">
+        <div class="shape shape-1"></div>
+        <div class="shape shape-2"></div>
+        <div class="shape shape-3"></div>
+    </div>
+
+    <a href="#main-content" class="skip-link">Skip to Main Content</a>
+    
+    <div id="aria-live-announcer" class="visually-hidden" aria-live="polite"></div>
+
+    <header>
+        <div class="container nav-wrapper">
+            <a href="index.html" class="logo" aria-label="Home - Satish Kumar">SK.</a>
+            <nav aria-label="Main Navigation">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="projects.html">Projects</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li>
+                        <button id="theme-toggle" class="theme-toggle" aria-label="Toggle Dark Mode" title="Toggle Theme">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+                                <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                            </svg>
+                        </button>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main-content" class="animate-fade-in todo-main">
+        <div class="container" style="max-width: 700px;">
+            <div class="todo-app card">
+                <div class="todo-header">
+                    <h1>Task Master</h1>
+                    <p>Stay organized, focused, and get things done.</p>
+                </div>
+
+                <form id="todo-form" class="todo-form" aria-label="Add new task">
+                    <div class="input-group">
+                        <input type="text" id="todo-input" class="todo-input" placeholder="What needs to be done?" aria-label="New task input" autocomplete="off" required>
+                        <button type="submit" class="btn btn-primary btn-add" aria-label="Add task">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg>
+                        </button>
+                    </div>
+                </form>
+
+                <div class="todo-filters" aria-label="Filter tasks">
+                    <button class="filter-btn active" data-filter="all">All</button>
+                    <button class="filter-btn" data-filter="active">Active</button>
+                    <button class="filter-btn" data-filter="completed">Completed</button>
+                </div>
+
+                <ul id="todo-list" class="todo-list" aria-live="polite">
+                    <!-- Tasks will be rendered here dynamically -->
+                </ul>
+
+                <div class="todo-footer">
+                    <span id="todo-count" class="todo-count">0 items left</span>
+                    <button id="clear-completed" class="clear-completed-btn" aria-label="Clear all completed tasks">Clear Completed</button>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Satish Kumar. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>

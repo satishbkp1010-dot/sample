@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects | Satish Kumar</title>
+    
+    <meta name="description" content="View the portfolio and past web development projects by Satish Kumar.">
+    <meta name="keywords" content="Projects, Portfolio, Web Development, Case Studies, Satish Kumar">
+    <meta name="author" content="Satish Kumar">
+    
+    <meta property="og:title" content="Projects | Satish Kumar">
+    <meta property="og:description" content="Explore my recent work and open source projects.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://satishkumar.com/projects.html">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@500;700;800&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <!-- Dynamic Background Shapes -->
+    <div class="bg-shapes">
+        <div class="shape shape-1"></div>
+        <div class="shape shape-2"></div>
+        <div class="shape shape-3"></div>
+    </div>
+
+    <a href="#main-content" class="skip-link">Skip to Main Content</a>
+    
+    <div id="aria-live-announcer" class="visually-hidden" aria-live="polite"></div>
+
+    <header>
+        <div class="container nav-wrapper">
+            <a href="index.html" class="logo" aria-label="Home - Satish Kumar">SK.</a>
+            <nav aria-label="Main Navigation">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="projects.html">Projects</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li>
+                        <button id="theme-toggle" class="theme-toggle" aria-label="Toggle Dark Mode" title="Toggle Theme">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+                                <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                            </svg>
+                        </button>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main-content" class="animate-fade-in">
+        <section class="container" aria-labelledby="projects-heading">
+            <h1 id="projects-heading" style="text-align: center; margin-bottom: 3rem;">My Projects</h1>
+            
+            <div class="grid">
+                <!-- Project 1 (To-Do App) -->
+                <article class="card" aria-labelledby="project-todo-title">
+                    <div class="card-content">
+                        <h3 id="project-todo-title">Task Master (To-Do App)</h3>
+                        <p>A fully functional interactive To-Do List built with vanilla JavaScript. Demonstrates state management, DOM manipulation, event delegation, and LocalStorage persistence with a modern glassmorphism design.</p>
+                    </div>
+                    <div class="card-actions">
+                        <a href="todo.html" class="btn btn-primary" aria-label="View live demo of Task Master">View App</a>
+                    </div>
+                </article>
+
+                <!-- Project 2 (Weather Dashboard) -->
+                <article class="card" aria-labelledby="project-weather-title">
+                    <div class="card-content">
+                        <h3 id="project-weather-title">Live Weather Dashboard</h3>
+                        <p>A real-time weather application that fetches data from the Open-Meteo REST API using asynchronous JavaScript. Features geocoding, 7-day forecasting, and dynamic UI updates.</p>
+                    </div>
+                    <div class="card-actions">
+                        <a href="weather.html" class="btn btn-primary" aria-label="View live demo of Weather Dashboard">View App</a>
+                    </div>
+                </article>
+
+                <!-- Project 3 (React E-commerce Capstone) -->
+                <article class="card" aria-labelledby="project-ecommerce-title">
+                    <div class="card-content">
+                        <h3 id="project-ecommerce-title">ShopNexus (React E-commerce)</h3>
+                        <p>A comprehensive Web Development Capstone Project. Built with React and Vite, featuring modular frontend architecture, React Router for seamless client-side navigation, and automated asset optimization. Ready for Vercel deployment.</p>
+                    </div>
+                    <div class="card-actions">
+                        <a href="ecommerce-capstone/index.html" class="btn btn-primary" aria-label="View source of ShopNexus">View Code</a>
+                    </div>
+                </article>
+
+                <!-- Project Alpha -->
+                <article class="card" aria-labelledby="project1-title">
+                    <div class="card-content">
+                        <h3 id="project1-title">Project Alpha</h3>
+                        <p>A fully responsive and accessible e-commerce platform built with semantic HTML and vanilla CSS. It features a complete shopping cart and checkout flow.</p>
+                    </div>
+                    <div class="card-actions">
+                        <a href="#" class="btn btn-primary" aria-label="View live demo of Project Alpha">View Project Alpha</a>
+                    </div>
+                </article>
+
+                <!-- Project 2 -->
+                <article class="card" aria-labelledby="project2-title">
+                    <div class="card-content">
+                        <h3 id="project2-title">Project Beta</h3>
+                        <p>An interactive data visualization dashboard. Implements complex grid layouts and prioritizes keyboard navigation for all interactive charts.</p>
+                    </div>
+                    <div class="card-actions">
+                        <a href="#" class="btn btn-primary" aria-label="View live demo of Project Beta">View Project Beta</a>
+                    </div>
+                </article>
+
+                <!-- Project 3 -->
+                <article class="card" aria-labelledby="project3-title">
+                    <div class="card-content">
+                        <h3 id="project3-title">Project Gamma</h3>
+                        <p>A lightweight, dependency-free CSS component library designed for fast loading times and strict adherence to WCAG color contrast guidelines.</p>
+                    </div>
+                    <div class="card-actions">
+                        <a href="#" class="btn btn-primary" aria-label="View live demo of Project Gamma">View Project Gamma</a>
+                    </div>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Satish Kumar. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>

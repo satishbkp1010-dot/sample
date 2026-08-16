@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Satish Kumar</title>
+    
+    <meta name="description" content="Get in touch with Satish Kumar for web development opportunities and collaborations.">
+    <meta name="keywords" content="Contact, Hire Web Developer, Satish Kumar, Freelance">
+    <meta name="author" content="Satish Kumar">
+    
+    <meta property="og:title" content="Contact | Satish Kumar">
+    <meta property="og:description" content="Reach out to discuss your next web development project.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://satishkumar.com/contact.html">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@500;700;800&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <!-- Dynamic Background Shapes -->
+    <div class="bg-shapes">
+        <div class="shape shape-1"></div>
+        <div class="shape shape-2"></div>
+        <div class="shape shape-3"></div>
+    </div>
+
+    <a href="#main-content" class="skip-link">Skip to Main Content</a>
+    
+    <div id="aria-live-announcer" class="visually-hidden" aria-live="polite"></div>
+
+    <header>
+        <div class="container nav-wrapper">
+            <a href="index.html" class="logo" aria-label="Home - Satish Kumar">SK.</a>
+            <nav aria-label="Main Navigation">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="projects.html">Projects</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li>
+                        <button id="theme-toggle" class="theme-toggle" aria-label="Toggle Dark Mode" title="Toggle Theme">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+                                <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                            </svg>
+                        </button>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main-content" class="animate-fade-in">
+        <section class="container" aria-labelledby="contact-heading" style="max-width: 600px; margin: 0 auto;">
+            <h1 id="contact-heading" style="text-align: center; margin-bottom: 2rem;">Get In Touch</h1>
+            <p style="text-align: center; margin-bottom: 2rem;">Have a project in mind or just want to say hi? Feel free to send a message!</p>
+            
+            <form action="#" method="POST" aria-label="Contact form" novalidate onsubmit="event.preventDefault(); document.getElementById('aria-live-announcer').textContent='Form submitted successfully.'; alert('This is a demo form. Submission simulated.');">
+                <div class="form-group">
+                    <label for="name">Full Name <span aria-hidden="true" style="color: var(--error-color);">*</span></label>
+                    <input type="text" id="name" name="name" required aria-required="true" autocomplete="name" placeholder="Full Name">
+                </div>
+                
+                <div class="form-group">
+                    <label for="email">Email Address <span aria-hidden="true" style="color: var(--error-color);">*</span></label>
+                    <input type="email" id="email" name="email" required aria-required="true" autocomplete="email" placeholder="xxx@example.com">
+                </div>
+                
+                <div class="form-group">
+                    <label for="message">Message <span aria-hidden="true" style="color: var(--error-color);">*</span></label>
+                    <textarea id="message" name="message" required aria-required="true" placeholder="How can I help you?"></textarea>
+                </div>
+                
+                <button type="submit" class="btn btn-primary" style="width: 100%;">Send Message</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Satish Kumar. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>

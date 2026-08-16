@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Satish Kumar | Personal Portfolio</title>
+    
+    <!-- SEO Optimization Meta Tags -->
+    <meta name="description" content="Personal portfolio of Satish Kumar, a passionate Web Developer specializing in accessible and performant web experiences.">
+    <meta name="keywords" content="Satish Kumar, Portfolio, Web Developer, Accessibility, HTML, CSS, JavaScript">
+    <meta name="author" content="Satish Kumar">
+    
+    <!-- Open Graph Tags -->
+    <meta property="og:title" content="Satish Kumar | Personal Portfolio">
+    <meta property="og:description" content="Discover the work, skills, and background of Satish Kumar.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://satishkumar.com">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@500;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Styles & Scripts -->
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <!-- Dynamic Background Shapes -->
+    <div class="bg-shapes">
+        <div class="shape shape-1"></div>
+        <div class="shape shape-2"></div>
+        <div class="shape shape-3"></div>
+    </div>
+
+    <a href="#main-content" class="skip-link">Skip to Main Content</a>
+    
+    <!-- ARIA Live Region for Announcements -->
+    <div id="aria-live-announcer" class="visually-hidden" aria-live="polite"></div>
+
+    <header>
+        <div class="container nav-wrapper">
+            <a href="index.html" class="logo" aria-label="Home - Satish Kumar">SK.</a>
+            <nav aria-label="Main Navigation">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="projects.html">Projects</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li>
+                        <button id="theme-toggle" class="theme-toggle" aria-label="Toggle Dark Mode" title="Toggle Theme">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+                                <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                            </svg>
+                        </button>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main-content" class="animate-fade-in">
+        <section class="container hero" aria-labelledby="hero-heading">
+            <h1 id="hero-heading">Hi, I'm Satish Kumar.</h1>
+            <p>I'm a Front-End Developer dedicated to building accessible, high-performance, and visually appealing web experiences.</p>
+            <a href="projects.html" class="btn btn-primary">View My Work</a>
+        </section>
+
+        <section class="container" aria-labelledby="skills-heading">
+            <h2 id="skills-heading" style="text-align: center; margin-bottom: 2rem;">Core Skills</h2>
+            <ul class="skills-list" aria-label="List of core skills">
+                <li class="skill-tag">Semantic HTML5</li>
+                <li class="skill-tag">Modern CSS3</li>
+                <li class="skill-tag">Vanilla JavaScript</li>
+                <li class="skill-tag">Web Accessibility (WCAG)</li>
+                <li class="skill-tag">Responsive Design</li>
+                <li class="skill-tag">Performance Optimization</li>
+            </ul>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Satish Kumar. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>
